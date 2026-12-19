@@ -1,0 +1,83 @@
+{
+  "boards": [
+    {
+      "id": "diy-s3",
+      "name": "ESP32-S3 DIY (micro + loa)",
+      "type": "diy",
+      "chip": "ESP32-S3",
+      "desc": "Mẫu cơ bản nhất: board ESP32-S3, micro INMP441 và amply MAX98357A lắp trên breadboard.",
+      "parts": "INMP441 + MAX98357A",
+      "display": "Không",
+      "level": "Dễ",
+      "art": "bread",
+      "image": "",
+      "order": 1
+    },
+    {
+      "id": "mini-c3",
+      "name": "Mini C3 (ESP32-C3 Super Mini)",
+      "type": "diy",
+      "chip": "ESP32-C3",
+      "desc": "Bản nhỏ gọn và rẻ nhất, có màn OLED nhỏ hiện trạng thái. Vừa lòng bàn tay.",
+      "parts": "INMP441 + MAX98357A",
+      "display": "OLED 0.96\"",
+      "level": "Dễ",
+      "art": "mini",
+      "image": "",
+      "order": 2
+    },
+    {
+      "id": "lcd-s3",
+      "name": "ESP32-S3 màn hình LCD",
+      "type": "screen",
+      "chip": "ESP32-S3",
+      "desc": "Có màn LCD màu hiện chữ và biểu cảm khi trò chuyện. Hợp để đặt trên bàn làm việc.",
+      "parts": "LCD ST7789 + INMP441 + MAX98357A",
+      "display": "LCD 1.54\" đến 2.4\"",
+      "level": "Vừa",
+      "art": "lcd",
+      "image": "images/lcd-s3-mxul9e6y.jpg",
+      "order": 3
+    },
+    {
+      "id": "box-s3",
+      "name": "ESP32-S3-BOX-3",
+      "type": "ready",
+      "chip": "ESP32-S3",
+      "desc": "Thiết bị dựng sẵn của Espressif có màn cảm ứng, micro và loa. Chỉ việc nạp là dùng.",
+      "parts": "Đã tích hợp sẵn",
+      "display": "Cảm ứng 2.4\"",
+      "level": "Rất dễ",
+      "art": "box",
+      "image": "",
+      "order": 4
+    },
+    {
+      "id": "cores3",
+      "name": "M5Stack CoreS3",
+      "type": "ready",
+      "chip": "ESP32-S3",
+      "desc": "Thiết bị dựng sẵn vỏ chắc chắn, có màn hình cảm ứng và camera. Không cần hàn dây.",
+      "parts": "Đã tích hợp sẵn",
+      "display": "Cảm ứng 2.0\"",
+      "level": "Rất dễ",
+      "art": "box",
+      "image": "",
+      "order": 5
+    },
+    {
+      "id": "otto-robot",
+      "name": "Robot để bàn Otto",
+      "type": "robot",
+      "chip": "ESP32-S3",
+      "desc": "Chatbot kèm thân robot có chân và tay dùng servo. Robot vừa nói vừa cử động.",
+      "parts": "Servo SG90 + micro + loa",
+      "display": "OLED 0.96\"",
+      "level": "Khó",
+      "art": "robot",
+      "image": "",
+      "order": 6
+    }
+  ],
+  "firmware": []
+}
