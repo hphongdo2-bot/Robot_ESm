@@ -33,7 +33,7 @@
       "chip": "ESP32-S3",
       "desc": "Có màn LCD màu hiện chữ và biểu cảm khi trò chuyện. Hợp để đặt trên bàn làm việc.",
       "parts": "LCD ST7789 + INMP441 + MAX98357A",
-      "display": "LCD 1.54\" đến 2.4\"",
+      "display": "LCD 1.54\"",
       "level": "Vừa",
       "art": "lcd",
       "image": "images/lcd-s3-mxul9e6y.jpg",
