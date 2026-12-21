@@ -99,16 +99,6 @@
       "updatedAt": 1797780971944,
       "bin": "firmware/diy-s3/V1.0.0-mxw0dfvsx3i.bin",
       "binUrl": ""
-    },
-    {
-      "id": "mxwpclzc0j0",
-      "boardId": "lcd-s3",
-      "version": "V1.0.0",
-      "notes": "",
-      "offset": 0,
-      "updatedAt": 1797822923592,
-      "bin": "firmware/lcd-s3/V1.0.0-mxwpclzc0j0.bin",
-      "binUrl": ""
     }
   ]
 }
