@@ -79,5 +79,16 @@
       "order": 6
     }
   ],
-  "firmware": []
+  "firmware": [
+    {
+      "id": "mxx4bxuatsw",
+      "boardId": "lcd-s3",
+      "version": "V1.0.0",
+      "notes": "",
+      "offset": 0,
+      "updatedAt": 1797848086546,
+      "bin": "firmware/lcd-s3/V1.0.0-mxx4bxuatsw.bin",
+      "binUrl": ""
+    }
+  ]
 }
