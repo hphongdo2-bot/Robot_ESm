@@ -81,16 +81,6 @@
   ],
   "firmware": [
     {
-      "id": "mxwpyjh467w",
-      "boardId": "lcd-s3",
-      "version": "V1.0.0",
-      "notes": "",
-      "offset": 0,
-      "updatedAt": 1797823946776,
-      "bin": "firmware/lcd-s3/V1.0.0-mxwpyjh467w.bin",
-      "binUrl": ""
-    },
-    {
       "id": "mxx3967h51r",
       "boardId": "lcd-s3",
       "version": "V1.0.0",
