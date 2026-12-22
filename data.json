@@ -79,16 +79,5 @@
       "order": 6
     }
   ],
-  "firmware": [
-    {
-      "id": "mxyob204tia",
-      "boardId": "lcd-s3",
-      "version": "V1.0.0",
-      "notes": "",
-      "offset": 0,
-      "updatedAt": 1797942103780,
-      "bin": "firmware/lcd-s3/V1.0.0-mxyob204tia.bin",
-      "binUrl": ""
-    }
-  ]
+  "firmware": []
 }
