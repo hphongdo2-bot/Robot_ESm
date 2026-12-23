@@ -79,5 +79,16 @@
       "order": 6
     }
   ],
-  "firmware": []
+  "firmware": [
+    {
+      "id": "my04b3ni8nw",
+      "boardId": "lcd-s3",
+      "version": "V1.0.0",
+      "notes": "",
+      "offset": 0,
+      "updatedAt": 1798029445950,
+      "bin": "firmware/lcd-s3/V1.0.0-my04b3ni8nw.bin",
+      "binUrl": ""
+    }
+  ]
 }
