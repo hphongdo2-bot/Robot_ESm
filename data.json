@@ -79,5 +79,16 @@
       "order": 6
     }
   ],
-  "firmware": []
+  "firmware": [
+    {
+      "id": "mxzn42k6q4w",
+      "boardId": "diy-s3",
+      "version": "V1.0.0",
+      "notes": "",
+      "offset": 0,
+      "updatedAt": 1798000564470,
+      "bin": "firmware/diy-s3/V1.0.0-mxzn42k6q4w.bin",
+      "binUrl": ""
+    }
+  ]
 }
