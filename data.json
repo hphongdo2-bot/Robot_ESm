@@ -90,5 +90,24 @@
       "bin": "firmware/lcd-s3/V1.0.0-my04b3ni8nw.bin",
       "binUrl": ""
     }
-  ]
+  ],
+  "site": {
+    "notice": {
+      "on": false,
+      "kind": "info",
+      "text": "",
+      "linkText": "",
+      "link": ""
+    },
+    "terms": {
+      "title": "Điều khoản sử dụng",
+      "body": "## 1. Phạm vi\nROBOT-ESm giới thiệu các mẫu chatbot Xiaozhi tự làm trên ESP32 và cung cấp công cụ nạp firmware ngay trên trình duyệt. Trang do cá nhân quản lý và không bán hàng.\n## 2. Bạn tự chịu trách nhiệm khi lắp và nạp\nBạn tự lắp phần cứng và tự nạp firmware. Hãy kiểm tra sơ đồ đấu dây, nguồn điện và pin trước khi cấp điện. Chủ trang không chịu trách nhiệm về hư hỏng thiết bị, mất dữ liệu hoặc thiệt hại phát sinh khi lắp ráp hoặc nạp firmware.\n## 3. Firmware và mã nguồn mở\nFirmware dựa trên dự án mã nguồn mở xiaozhi-esp32 và theo giấy phép của kho gốc. Bản đăng ở đây có thể đã được chỉnh sửa. Bạn dùng, sửa và chia sẻ lại theo đúng giấy phép đó.\n## 4. Dịch vụ bên thứ ba\nSau khi nạp, thiết bị kết nối tới máy chủ Xiaozhi (xiaozhi.me) hoặc máy chủ khác mà bạn cấu hình. Các dịch vụ đó có điều khoản riêng và chủ trang không kiểm soát chúng.\n## 5. Nội dung trên trang\nHình ảnh, sơ đồ và hướng dẫn do chủ trang đăng. Bạn được dùng cho mục đích cá nhân. Hãy xin phép trước khi sao chép để bán hoặc đăng lại.\n## 6. Thay đổi\nĐiều khoản có thể thay đổi. Ngày cập nhật gần nhất ghi ở đầu trang."
+    },
+    "privacy": {
+      "title": "Chính sách thông tin cá nhân",
+      "body": "## Trang này thu thập gì?\nTrang không có tài khoản người dùng, không có biểu mẫu thu thập họ tên, email hay số điện thoại, và không tự đặt cookie theo dõi hay quảng cáo.\n## Dữ liệu kỹ thuật do bên thứ ba nhận\n- GitHub Pages lưu trang và có thể ghi nhật ký truy cập (địa chỉ IP, loại trình duyệt) theo chính sách của GitHub.\n- Google Fonts cung cấp phông chữ nên Google nhận địa chỉ IP của bạn khi mở trang.\n- unpkg.com cung cấp công cụ nạp firmware nên cũng nhận địa chỉ IP khi tải công cụ này.\n## Khi nạp firmware\nViệc nạp chạy trong trình duyệt qua Web Serial. File firmware tải từ kho GitHub của trang về máy bạn rồi ghi thẳng vào board. Trang không đọc dữ liệu nào khác trên máy bạn.\n## Khi dùng chatbot\nSau khi nạp, thiết bị gửi âm thanh giọng nói tới máy chủ Xiaozhi để nhận dạng và trả lời. Dữ liệu này do dịch vụ đó xử lý theo chính sách riêng của họ và không đi qua trang này. Đừng nói mật khẩu, số thẻ hay giấy tờ cá nhân gần thiết bị.\n## Lưu trên trình duyệt\nTrang chỉ nhớ tạm việc bạn đã đóng thông báo, trong phiên duyệt hiện tại. Riêng chủ trang, nếu chọn “Nhớ token”, token GitHub được lưu trong trình duyệt của chủ trang.\n## Yêu cầu của bạn\nNếu có câu hỏi hoặc muốn yêu cầu gỡ thông tin về mình, hãy liên hệ chủ trang theo mục liên hệ bên dưới."
+    },
+    "contact": "",
+    "updatedAt": 1798178250913
+  }
 }
