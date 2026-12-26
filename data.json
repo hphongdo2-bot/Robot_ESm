@@ -79,7 +79,18 @@
       "order": 6
     }
   ],
-  "firmware": [],
+  "firmware": [
+    {
+      "id": "my43ew5r4ah",
+      "boardId": "lcd-s3",
+      "version": "V1.0.0",
+      "notes": "",
+      "offset": 0,
+      "updatedAt": 1798269807951,
+      "bin": "firmware/lcd-s3/V1.0.0-my43ew5r4ah.bin",
+      "binUrl": ""
+    }
+  ],
   "site": {
     "notice": {
       "on": false,
