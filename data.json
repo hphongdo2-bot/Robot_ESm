@@ -79,7 +79,18 @@
       "order": 6
     }
   ],
-  "firmware": [],
+  "firmware": [
+    {
+      "id": "my5x94hpm0r",
+      "boardId": "lcd-s3",
+      "version": "V1.0.0",
+      "notes": "",
+      "offset": 0,
+      "updatedAt": 1798380393469,
+      "bin": "firmware/lcd-s3/V1.0.0-my5x94hpm0r.bin",
+      "binUrl": ""
+    }
+  ],
   "site": {
     "notice": {
       "on": false,
